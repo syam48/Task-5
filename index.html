@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🚀 Pro Task Manager</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>🚀 Pro Task Manager</h1>
+    <button id="darkBtn">🌙</button>
+</header>
+
+<div class="card">
+
+<div class="controls">
+    <input type="text" id="taskInput" placeholder="Enter task..." />
+
+    <select id="priority">
+        <option value="Low">🟢 Low</option>
+        <option value="Medium">🟠 Medium</option>
+        <option value="High">🔴 High</option>
+    </select>
+
+    <button id="addBtn">Add Task</button>
+</div>
+
+<input type="text" id="search" placeholder="🔍 Search tasks..." />
+
+<div class="filters">
+    <button onclick="filterTasks('all')">All</button>
+    <button onclick="filterTasks('completed')">Completed</button>
+    <button onclick="filterTasks('pending')">Pending</button>
+</div>
+
+<div class="stats">
+    <div class="stat-box">
+        <p>Total</p>
+        <h2 id="totalTasks">0</h2>
+    </div>
+
+    <div class="stat-box">
+        <p>Completed</p>
+        <h2 id="completedTasks">0</h2>
+    </div>
+
+    <div class="stat-box">
+        <p>Pending</p>
+        <h2 id="pendingTasks">0</h2>
+    </div>
+</div>
+
+<div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
